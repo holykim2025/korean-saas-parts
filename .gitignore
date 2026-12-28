@@ -1,0 +1,5 @@
+node_modules/
+.env*
+solapi-out.json
+__pycache__/
+*.zip
